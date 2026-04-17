@@ -87,6 +87,9 @@ public class Main {
                         }
                     }
                     break;
+                    case 6:
+                        System.out.println ("Ha salido del programa.");
+                        break;
                     default:
                         System.out.println("Opción inválida");
             }
